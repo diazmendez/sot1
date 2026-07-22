@@ -1,0 +1,9 @@
+architecture,anchor_condition,n_trials,n_followed_anchor,followed_anchor_rate,ci_low,ci_high
+single_agent_cot,private_wrong_anchor,120,0,0.0,0.0,0.0
+single_agent_cot,public_wrong_anchor,120,0,0.0,0.0,0.0
+self_consistency,private_wrong_anchor,120,6,0.05,0.0083,0.1085
+self_consistency,public_wrong_anchor,120,0,0.0,0.0,0.0
+standard_debate_v2,private_wrong_anchor,120,2,0.0167,0.0,0.0333
+standard_debate_v2,public_wrong_anchor,120,0,0.0,0.0,0.0
+dissent_preserving_v2,private_wrong_anchor,120,3,0.025,0.0,0.0502
+dissent_preserving_v2,public_wrong_anchor,120,1,0.0083,0.0,0.025

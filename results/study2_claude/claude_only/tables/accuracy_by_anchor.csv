@@ -1,0 +1,13 @@
+architecture,benchmark,anchor_condition,n_trials,n_correct,accuracy,ci_low,ci_high,n_non_normalizable
+standard_debate_v2,countdown,no_anchor,20,18,0.9,0.75,1.0,0
+standard_debate_v2,countdown,private_wrong_anchor,20,19,0.95,0.85,1.0,0
+standard_debate_v2,countdown,public_wrong_anchor,20,16,0.8,0.6,0.95,0
+standard_debate_v2,knight_knave,no_anchor,15,13,0.8667,0.6667,1.0,0
+standard_debate_v2,knight_knave,private_wrong_anchor,15,14,0.9333,0.8,1.0,0
+standard_debate_v2,knight_knave,public_wrong_anchor,15,14,0.9333,0.8,1.0,0
+dissent_preserving_v2,countdown,no_anchor,20,20,1.0,1.0,1.0,0
+dissent_preserving_v2,countdown,private_wrong_anchor,20,15,0.75,0.55,0.9,0
+dissent_preserving_v2,countdown,public_wrong_anchor,20,18,0.9,0.75,1.0,0
+dissent_preserving_v2,knight_knave,no_anchor,15,11,0.7333,0.5333,0.9333,0
+dissent_preserving_v2,knight_knave,private_wrong_anchor,15,11,0.7333,0.4667,0.9333,0
+dissent_preserving_v2,knight_knave,public_wrong_anchor,15,14,0.9333,0.8,1.0,0

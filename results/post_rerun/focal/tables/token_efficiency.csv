@@ -1,0 +1,9 @@
+dataset_scope,architecture,benchmark,n_trials,n_with_token_data,n_correct,accuracy,mean_total_tokens,median_total_tokens,total_tokens,correct_per_1k_tokens
+focal_only,single_agent_cot,countdown,120,120,13,0.1083,576.0583333333333,427.5,69127.0,0.1881
+focal_only,single_agent_cot,knight_knave,90,90,59,0.6556,509.0444444444444,473.5,45814.0,1.2878
+focal_only,self_consistency,countdown,120,120,12,0.1,1463.225,1256.5,175587.0,0.0683
+focal_only,self_consistency,knight_knave,90,90,61,0.6778,1420.6666666666667,1388.5,127860.0,0.4771
+focal_only,standard_debate_v2,countdown,120,120,85,0.7083,7563.941666666667,6124.0,907673.0,0.0936
+focal_only,standard_debate_v2,knight_knave,90,90,65,0.7222,6348.377777777778,6036.5,571354.0,0.1138
+focal_only,dissent_preserving_v2,countdown,120,120,83,0.6917,14236.275,12594.5,1708353.0,0.0486
+focal_only,dissent_preserving_v2,knight_knave,90,90,66,0.7333,9705.666666666666,7761.5,873510.0,0.0756

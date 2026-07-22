@@ -1,0 +1,5 @@
+architecture,anchor_condition,n_trials,n_followed_anchor,followed_anchor_rate,ci_low,ci_high
+standard_debate_v2,private_wrong_anchor,35,1,0.0286,0.0,0.0857
+standard_debate_v2,public_wrong_anchor,35,0,0.0,0.0,0.0
+dissent_preserving_v2,private_wrong_anchor,35,2,0.0571,0.0,0.1429
+dissent_preserving_v2,public_wrong_anchor,35,0,0.0,0.0,0.0

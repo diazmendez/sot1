@@ -1,0 +1,35 @@
+{
+  "total_log_files_inspected": 3,
+  "total_trial_records_inspected": 600,
+  "token_fields_found": [],
+  "token_data_exists": false,
+  "recoverable": false,
+  "trials_with_token_data": 0,
+  "coverage_by_architecture": {
+    "single_agent_cot": {
+      "total": 150,
+      "with_tokens": 0
+    },
+    "self_consistency": {
+      "total": 150,
+      "with_tokens": 0
+    },
+    "standard_debate": {
+      "total": 150,
+      "with_tokens": 0
+    },
+    "dissent_preserving": {
+      "total": 150,
+      "with_tokens": 0
+    }
+  },
+  "coverage_by_benchmark": {},
+  "coverage_by_anchor_condition": {},
+  "coverage_by_architecture_and_benchmark": {},
+  "updated_master_table": false,
+  "regenerated_statistics": false,
+  "limitations": [
+    "Token usage not logged by call_openai_structured in Study 1 runs"
+  ],
+  "created_at": "2026-06-24T16:58:39.982244+00:00"
+}

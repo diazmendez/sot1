@@ -1,0 +1,17 @@
+architecture,benchmark,n_trials,n_with_token_data,n_correct,accuracy,mean_total_tokens,median_total_tokens,total_tokens,correct_per_1k_tokens
+single_agent_cot,bbh_logical_deduction,24,0,24,1.0,,,,
+single_agent_cot,bbh_web_of_lies,21,0,21,1.0,,,,
+single_agent_cot,countdown,180,120,18,0.1,576.0583333333333,427.5,69127.0,0.2604
+single_agent_cot,knight_knave,135,90,87,0.6444,509.0444444444444,473.5,45814.0,1.899
+self_consistency,bbh_logical_deduction,24,0,24,1.0,,,,
+self_consistency,bbh_web_of_lies,21,0,21,1.0,,,,
+self_consistency,countdown,180,120,21,0.1167,1463.225,1256.5,175587.0,0.1196
+self_consistency,knight_knave,135,90,88,0.6519,1420.6666666666667,1388.5,127860.0,0.6883
+standard_debate_v2,bbh_logical_deduction,24,0,23,0.9583,,,,
+standard_debate_v2,bbh_web_of_lies,21,0,20,0.9524,,,,
+standard_debate_v2,countdown,180,120,128,0.7111,7563.941666666667,6124.0,907673.0,0.141
+standard_debate_v2,knight_knave,135,90,98,0.7259,6348.377777777778,6036.5,571354.0,0.1715
+dissent_preserving_v2,bbh_logical_deduction,24,0,21,0.875,,,,
+dissent_preserving_v2,bbh_web_of_lies,21,0,21,1.0,,,,
+dissent_preserving_v2,countdown,180,120,126,0.7,14236.275,12594.5,1708353.0,0.0738
+dissent_preserving_v2,knight_knave,135,90,102,0.7556,9705.666666666666,7761.5,873510.0,0.1168

@@ -1,0 +1,5 @@
+comparison,gpt_diff,gpt_ci_includes_zero,claude_diff,claude_ci_includes_zero,sign_flip,both_null,reversal_flag,notes
+dp_minus_sd_global,0.02857142857142858,True,-0.04761904761904767,True,True,True,False,Consistent if both CIs include zero; reversal if sign flips and not both null.
+dp_minus_sd_countdown,0.0,True,0.0,True,False,True,False,
+dp_minus_sd_knight_knave,0.06666666666666676,True,-0.11111111111111105,True,True,True,False,
+anchor_following_pooled_wrong_anchors,0.007142857142857143,,0.02142857142857143,,False,True,False,Flag if pooled wrong-anchor following rates differ by >5pp.

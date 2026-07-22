@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[codz]
+*.so
+.env
+env/
+venv/
+.venv/
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated results (regenerable)
+results/master_trials.parquet
+results/post_rerun/_build/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.toc

@@ -1,0 +1,5 @@
+architecture,benchmark,n_trials,n_with_token_data,n_correct,accuracy,mean_total_tokens,median_total_tokens,total_tokens,correct_per_1k_tokens
+standard_debate_v2,countdown,60,60,53,0.8833,15687.766666666666,14881.0,941266.0,0.0563
+standard_debate_v2,knight_knave,45,45,41,0.9111,16315.355555555556,15924.0,734191.0,0.0558
+dissent_preserving_v2,countdown,60,60,53,0.8833,21545.166666666668,20829.5,1292710.0,0.041
+dissent_preserving_v2,knight_knave,45,45,36,0.8,21254.2,20018.0,956439.0,0.0376

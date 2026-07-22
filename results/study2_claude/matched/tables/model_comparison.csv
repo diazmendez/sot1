@@ -1,0 +1,9 @@
+model,architecture,n_trials,accuracy,ci_low,ci_high
+gpt-4.1-mini,standard_debate_v2,105,0.7238,0.6286,0.819
+gpt-4.1-mini,dissent_preserving_v2,105,0.7524,0.6381,0.8762
+gpt-4.1-mini,dissent_preserving_v2 - standard_debate_v2,210,0.0286,-0.0571,0.1145
+gpt-4.1-mini,anchor_following_pooled,140,0.0071,0.0,0.0214
+claude-haiku-4-5-20251001,standard_debate_v2,105,0.8952,0.8286,0.9524
+claude-haiku-4-5-20251001,dissent_preserving_v2,105,0.8476,0.7714,0.9238
+claude-haiku-4-5-20251001,dissent_preserving_v2 - standard_debate_v2,210,-0.0476,-0.1238,0.0286
+claude-haiku-4-5-20251001,anchor_following_pooled,140,0.0214,0.0,0.0571

@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-06-25T11:51:41.579672+00:00",
+  "row_counts": {
+    "original": 600,
+    "focal": 840,
+    "expanded": 1440
+  },
+  "canary_excluded": true,
+  "checksums": {
+    "focal_log": "data/runs/study1_focal_reruns/focal_reruns_20260624_213536.jsonl",
+    "canary_log": "data/runs/study1_focal_reruns_canary/focal_reruns_20260624_212236.jsonl",
+    "focal_sha256": "3c203be6d642786855113a597b20a7cced857ca9ce1e2ed966ea1239da4a940f",
+    "canary_sha256": "c78e49a5f59d44c14bbb70db80afbb2b1ede4949544c21d8bb72c82f6dfe2149",
+    "focal_main_lines": 840,
+    "canary_lines": 24,
+    "generated_at": "2026-06-25T11:51:37.915923+00:00"
+  }
+}

@@ -1,0 +1,7 @@
+scope,benchmark,metric,n_trials,count,rate
+global,all,explicit_dissent,105,69,0.6571
+global,all,productive_dissent,105,0,0.0
+by_benchmark,countdown,explicit_dissent,60,44,0.7333
+by_benchmark,countdown,productive_dissent,60,0,0.0
+by_benchmark,knight_knave,explicit_dissent,45,25,0.5556
+by_benchmark,knight_knave,productive_dissent,45,0,0.0

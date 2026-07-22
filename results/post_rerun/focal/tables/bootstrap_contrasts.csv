@@ -1,0 +1,7 @@
+contrast,benchmark,architecture_a,architecture_b,accuracy_a,accuracy_b,diff,ci_low,ci_high,n_a,n_b
+dissent_preserving_v2 - standard_debate_v2,global,dissent_preserving_v2,standard_debate_v2,0.7095,0.7143,-0.0048,-0.0715,0.0571,210,210
+standard_debate_v2 - single_agent_cot,global,standard_debate_v2,single_agent_cot,0.7143,0.3429,0.3714,0.2857,0.4667,210,210
+dissent_preserving_v2 - single_agent_cot,global,dissent_preserving_v2,single_agent_cot,0.7095,0.3429,0.3667,0.3,0.4333,210,210
+self_consistency - single_agent_cot,global,self_consistency,single_agent_cot,0.3476,0.3429,0.0048,-0.0429,0.0524,210,210
+dissent_preserving_v2 - standard_debate_v2,countdown,dissent_preserving_v2,standard_debate_v2,0.6917,0.7083,-0.0167,-0.1,0.0667,120,120
+dissent_preserving_v2 - standard_debate_v2,knight_knave,dissent_preserving_v2,standard_debate_v2,0.7333,0.7222,0.0111,-0.0889,0.1111,90,90

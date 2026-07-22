@@ -1,0 +1,9 @@
+architecture,benchmark,n_trials,n_correct,accuracy,ci_low,ci_high,n_non_normalizable
+single_agent_cot,countdown,120,13,0.1083,0.0417,0.2,0
+single_agent_cot,knight_knave,90,59,0.6556,0.4667,0.8444,0
+self_consistency,countdown,120,12,0.1,0.0083,0.2167,0
+self_consistency,knight_knave,90,61,0.6778,0.4889,0.8556,0
+standard_debate_v2,countdown,120,85,0.7083,0.5833,0.8167,12
+standard_debate_v2,knight_knave,90,65,0.7222,0.5444,0.9,0
+dissent_preserving_v2,countdown,120,83,0.6917,0.575,0.8083,10
+dissent_preserving_v2,knight_knave,90,66,0.7333,0.5667,0.9,0

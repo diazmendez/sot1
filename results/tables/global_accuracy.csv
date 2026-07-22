@@ -1,0 +1,5 @@
+architecture,n_trials,n_correct,accuracy,ci_low,ci_high,n_non_normalizable
+single_agent_cot,360,150,0.4167,0.4133,0.6556,0
+self_consistency,360,154,0.4278,0.4199,0.6667,0
+standard_debate_v2,360,269,0.7472,0.7178,0.8578,17
+dissent_preserving_v2,360,270,0.75,0.7067,0.8623,16

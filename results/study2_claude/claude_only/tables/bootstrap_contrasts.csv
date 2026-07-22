@@ -1,0 +1,4 @@
+contrast,benchmark,architecture_a,architecture_b,accuracy_a,accuracy_b,diff,ci_low,ci_high,n_a,n_b
+dissent_preserving_v2 - standard_debate_v2,global,dissent_preserving_v2,standard_debate_v2,0.8476,0.8952,-0.0476,-0.1238,0.0286,105,105
+dissent_preserving_v2 - standard_debate_v2,countdown,dissent_preserving_v2,standard_debate_v2,0.8833,0.8833,0.0,-0.0833,0.1,60,60
+dissent_preserving_v2 - standard_debate_v2,knight_knave,dissent_preserving_v2,standard_debate_v2,0.8,0.9111,-0.1111,-0.2667,0.0,45,45
