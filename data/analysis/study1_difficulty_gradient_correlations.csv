@@ -1,0 +1,10 @@
+scope,predictor,outcome,n,spearman_r,spearman_p,ols_slope,note
+benchmark_n4_original_rep1,baseline_single_agent_cot_accuracy,standard_minus_single_agent_cot,4,-0.9487,,-0.6244,exploratory only (n=4 benchmarks); not inferential
+benchmark_n4_original_rep1,baseline_single_agent_cot_accuracy,dissent_preserving_minus_single_agent_cot,4,-0.8333,,-0.7824,exploratory only (n=4 benchmarks); not inferential
+benchmark_n4_original_rep1,baseline_single_agent_cot_accuracy,dissent_preserving_minus_standard_debate,4,-0.3333,,-0.1579,exploratory only (n=4 benchmarks); not inferential
+problem_n50_original_rep1,baseline_single_agent_cot,standard_minus_single_agent_cot,50,-0.611,0.0,-0.5588,binary per-problem rates at rep=1; exploratory
+problem_n50_original_rep1,baseline_single_agent_cot,dissent_preserving_minus_single_agent_cot,50,-0.7074,0.0,-0.7633,binary per-problem rates at rep=1; exploratory
+problem_n50_original_rep1,baseline_single_agent_cot,dissent_preserving_minus_standard_debate,50,-0.2211,0.1162,-0.2045,binary per-problem rates at rep=1; exploratory
+problem_n35_discriminative_rep1_3,baseline_single_agent_cot,standard_minus_single_agent_cot,35,-0.592,0.0,-0.6618,"35 discriminative problems, mean over repetitions 1-3; exploratory"
+problem_n35_discriminative_rep1_3,baseline_single_agent_cot,dissent_preserving_minus_single_agent_cot,35,-0.663,0.0,-0.664,"35 discriminative problems, mean over repetitions 1-3; exploratory"
+problem_n35_discriminative_rep1_3,baseline_single_agent_cot,dissent_preserving_minus_standard_debate,35,-0.0079,0.9638,-0.0022,"35 discriminative problems, mean over repetitions 1-3; exploratory"

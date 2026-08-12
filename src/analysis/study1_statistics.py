@@ -310,7 +310,7 @@ def write_statistical_report(out_dir, global_acc, bench_acc, anchor_fol, dissent
     lines.append("\n## Interpretation\n")
     lines.append("Non-normalizable model outputs were retained as valid experimental trials and counted as incorrect answers. This preserves the full 600-trial denominator and avoids inflating accuracy by excluding format failures.\n")
     lines.append("Anchor-following was rare under neutral wrong-anchor presentation (≤4% across all architectures).\n")
-    lines.append("The main observed gain is from explicit multi-agent deliberation relative to single-agent and self-consistency baselines. Dissent-Preserving shows selective, task-dependent differences relative to Standard Debate, which should be interpreted with uncertainty intervals.\n")
+    lines.append("The observed performance gap separates the deliberative architectures from the evaluated non-deliberative baselines. Dissent-Preserving does not show a reliable accuracy advantage over Standard Debate; differences should be interpreted with uncertainty intervals.\n")
 
     with open(out_dir / "statistical_report.md", "w") as f:
         f.write("\n".join(lines) + "\n")

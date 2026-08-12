@@ -1,6 +1,6 @@
 # Spec 014 Audit Report
 
-- Generated: 2026-06-25T11:51:41.579312+00:00
+- Generated: 2026-08-12T05:00:12.417903+00:00
 
 ## Row counts
 

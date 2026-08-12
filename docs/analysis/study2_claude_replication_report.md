@@ -1,6 +1,6 @@
 # Study 2 Claude Replication — Consolidation Report
 
-- Generated: 2026-06-26T05:27:08.545002+00:00
+- Generated: 2026-08-12T05:00:27.842176+00:00
 - Spec: `017_claude_haiku_45_cross_provider_robustness_replication`
 - Stage: 4 (consolidation; manuscript not edited)
 

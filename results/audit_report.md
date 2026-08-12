@@ -1,6 +1,6 @@
 # Master Trial Table Audit Report
 
-- Generated: 2026-06-25T04:50:05.947465+00:00
+- Generated: 2026-08-12T04:59:51.129914+00:00
 - Total log files discovered: 4
 - Total trial records discovered: 1440
 - Protocol-valid clean trials (included): 1440

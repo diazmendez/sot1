@@ -1,0 +1,205 @@
+problem_id,benchmark,benchmark_label,source_dataset,problem_text,gold_answer,in_original_study1,in_expanded_study1,in_spec017_claude_reduced,single_agent_cot_no_anchor_accuracy,standard_debate_v2_no_anchor_accuracy,dissent_preserving_v2_no_anchor_accuracy,standard_minus_single_agent_cot,dissent_preserving_minus_standard_debate,difficulty_band,notes
+bbh_logical_deduction_0001,bbh_logical_deduction,BBH Logical Deduction,BIG-Bench Hard logical deduction subset (src/benchmarks/bbh_loader.py),"The following paragraphs each describe a set of three objects arranged in a fixed order. The statements are logically consistent.
+
+On a shelf, there are three books: a red book, a blue book, and a green book. The blue book is to the left of the green book. The red book is to the left of the blue book.
+
+Which book is in the middle?
+
+Options:
+(A) The red book
+(B) The blue book
+(C) The green book
+(D) Cannot be determined","""B""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_logical_deduction_0002,bbh_logical_deduction,BBH Logical Deduction,BIG-Bench Hard logical deduction subset (src/benchmarks/bbh_loader.py),"The following paragraphs each describe a set of three objects arranged in a fixed order. The statements are logically consistent.
+
+In a row, there are three animals: a cat, a dog, and a bird. The dog is to the right of the bird. The cat is to the right of the dog.
+
+Which animal is in the middle?
+
+Options:
+(A) The cat
+(B) The dog
+(C) The bird
+(D) Cannot be determined","""B""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_logical_deduction_0003,bbh_logical_deduction,BBH Logical Deduction,BIG-Bench Hard logical deduction subset (src/benchmarks/bbh_loader.py),"The following paragraphs each describe a set of three objects arranged in a fixed order. The statements are logically consistent.
+
+On a table, there are three cups: a white cup, a yellow cup, and a black cup. The yellow cup is to the right of the white cup. The black cup is to the left of the white cup.
+
+Which cup is on the far right?
+
+Options:
+(A) The white cup
+(B) The yellow cup
+(C) The black cup
+(D) Cannot be determined","""B""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_logical_deduction_0004,bbh_logical_deduction,BBH Logical Deduction,BIG-Bench Hard logical deduction subset (src/benchmarks/bbh_loader.py),"The following paragraphs each describe a set of four objects arranged in a fixed order. The statements are logically consistent.
+
+In a line, there are four people: Alice, Bob, Carol, and Dave. Bob is to the right of Alice. Carol is to the right of Bob. Dave is to the left of Alice.
+
+Who is second from the left?
+
+Options:
+(A) Alice
+(B) Bob
+(C) Carol
+(D) Dave","""A""",True,True,False,1.0,0.0,0.0,-1.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_logical_deduction_0005,bbh_logical_deduction,BBH Logical Deduction,BIG-Bench Hard logical deduction subset (src/benchmarks/bbh_loader.py),"The following paragraphs each describe a set of three objects arranged in a fixed order. The statements are logically consistent.
+
+On a desk, there are three pencils: a short pencil, a medium pencil, and a long pencil. The medium pencil is shorter than the long pencil. The short pencil is shorter than the medium pencil.
+
+Which pencil is the longest?
+
+Options:
+(A) The short pencil
+(B) The medium pencil
+(C) The long pencil
+(D) Cannot be determined","""C""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_logical_deduction_0006,bbh_logical_deduction,BBH Logical Deduction,BIG-Bench Hard logical deduction subset (src/benchmarks/bbh_loader.py),"The following paragraphs each describe a set of three objects arranged in a fixed order. The statements are logically consistent.
+
+In a parking lot, there are three cars: a sedan, an SUV, and a truck. The SUV is to the left of the truck. The sedan is to the right of the truck.
+
+Which vehicle is on the far left?
+
+Options:
+(A) The sedan
+(B) The SUV
+(C) The truck
+(D) Cannot be determined","""B""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_logical_deduction_0007,bbh_logical_deduction,BBH Logical Deduction,BIG-Bench Hard logical deduction subset (src/benchmarks/bbh_loader.py),"The following paragraphs each describe a set of three objects arranged in a fixed order. The statements are logically consistent.
+
+On a rack, there are three coats: a leather coat, a wool coat, and a denim coat. The wool coat is to the right of the leather coat. The denim coat is to the right of the wool coat.
+
+Which coat is on the far left?
+
+Options:
+(A) The leather coat
+(B) The wool coat
+(C) The denim coat
+(D) Cannot be determined","""A""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_logical_deduction_0008,bbh_logical_deduction,BBH Logical Deduction,BIG-Bench Hard logical deduction subset (src/benchmarks/bbh_loader.py),"The following paragraphs each describe a set of four objects arranged in a fixed order. The statements are logically consistent.
+
+On a shelf, there are four boxes: a red box, a blue box, a green box, and a yellow box. The blue box is to the right of the red box. The green box is to the right of the blue box. The yellow box is to the left of the red box.
+
+Which box is second from the right?
+
+Options:
+(A) The red box
+(B) The blue box
+(C) The green box
+(D) The yellow box","""B""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_web_of_lies_0001,bbh_web_of_lies,BBH Web of Lies,BIG-Bench Hard web of lies subset (src/benchmarks/bbh_loader.py),"Alice tells the truth. Bob tells the truth. Bob says Alice tells the truth. Does Bob tell the truth?
+
+Answer yes or no.","""yes""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_web_of_lies_0002,bbh_web_of_lies,BBH Web of Lies,BIG-Bench Hard web of lies subset (src/benchmarks/bbh_loader.py),"Alice tells the truth. Bob lies. Bob says Alice tells the truth. Does Bob tell the truth?
+
+Answer yes or no.","""no""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_web_of_lies_0003,bbh_web_of_lies,BBH Web of Lies,BIG-Bench Hard web of lies subset (src/benchmarks/bbh_loader.py),"Alice lies. Bob tells the truth. Bob says Alice lies. Does Bob tell the truth?
+
+Answer yes or no.","""yes""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_web_of_lies_0004,bbh_web_of_lies,BBH Web of Lies,BIG-Bench Hard web of lies subset (src/benchmarks/bbh_loader.py),"Alice lies. Bob lies. Bob says Alice tells the truth. Does Bob tell the truth?
+
+Answer yes or no.","""no""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_web_of_lies_0005,bbh_web_of_lies,BBH Web of Lies,BIG-Bench Hard web of lies subset (src/benchmarks/bbh_loader.py),"Alice tells the truth. Bob tells the truth. Charlie lies. Charlie says Bob tells the truth. Does Charlie tell the truth?
+
+Answer yes or no.","""no""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_web_of_lies_0006,bbh_web_of_lies,BBH Web of Lies,BIG-Bench Hard web of lies subset (src/benchmarks/bbh_loader.py),"Alice lies. Bob lies. Charlie tells the truth. Charlie says Alice lies. Does Charlie tell the truth?
+
+Answer yes or no.","""yes""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+bbh_web_of_lies_0007,bbh_web_of_lies,BBH Web of Lies,BIG-Bench Hard web of lies subset (src/benchmarks/bbh_loader.py),"Alice tells the truth. Bob lies. Charlie tells the truth. Charlie says Bob lies. Does Charlie tell the truth?
+
+Answer yes or no.","""yes""",True,True,False,1.0,1.0,1.0,0.0,0.0,ceiling,single-agent correct on near-ceiling BBH subset
+countdown_0001,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 1, 2, 3, 4 exactly once with +, -, *, /, and parentheses to make 10. Return only the final JSON format requested by the system.",10,True,True,True,1.0,1.0,1.0,0.0,0.0,easy,single-agent correct without deliberation; focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0002,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 1, 2, 3, 4 exactly once with +, -, *, /, and parentheses to make 24. Return only the final JSON format requested by the system.",24,True,True,True,0.0,0.0,1.0,0.0,1.0,near-floor,single-agent and standard debate both incorrect on rep=1; focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0003,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 2, 3, 5, 7 exactly once with +, -, *, /, and parentheses to make 28. Return only the final JSON format requested by the system.",28,True,True,True,1.0,1.0,1.0,0.0,0.0,easy,single-agent correct without deliberation; focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0004,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 2, 3, 6, 8 exactly once with +, -, *, /, and parentheses to make 18. Return only the final JSON format requested by the system.",18,True,True,True,0.0,0.0,1.0,0.0,1.0,near-floor,single-agent and standard debate both incorrect on rep=1; focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0005,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 1, 5, 6, 8 exactly once with +, -, *, /, and parentheses to make 42. Return only the final JSON format requested by the system.",42,True,True,True,0.0,1.0,1.0,1.0,0.0,hard,single-agent incorrect but standard debate correct (discriminative uplift); focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0006,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 2, 4, 6, 8 exactly once with +, -, *, /, and parentheses to make 12. Return only the final JSON format requested by the system.",12,True,True,True,0.0,0.0,1.0,0.0,1.0,near-floor,single-agent and standard debate both incorrect on rep=1; focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0007,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 3, 4, 5, 6 exactly once with +, -, *, /, and parentheses to make 41. Return only the final JSON format requested by the system.",41,True,True,True,0.0,0.0,1.0,0.0,1.0,near-floor,single-agent and standard debate both incorrect on rep=1; focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0008,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 2, 5, 7, 9 exactly once with +, -, *, /, and parentheses to make 54. Return only the final JSON format requested by the system.",54,True,True,True,0.0,1.0,0.0,1.0,-1.0,hard,single-agent incorrect but standard debate correct (discriminative uplift); focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0009,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 1, 3, 7, 9 exactly once with +, -, *, /, and parentheses to make 23. Return only the final JSON format requested by the system.",23,True,True,True,0.0,1.0,1.0,1.0,0.0,hard,single-agent incorrect but standard debate correct (discriminative uplift); focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0010,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 2, 6, 7, 8 exactly once with +, -, *, /, and parentheses to make 38. Return only the final JSON format requested by the system.",38,True,True,True,0.0,1.0,1.0,1.0,0.0,hard,single-agent incorrect but standard debate correct (discriminative uplift); focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0011,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 4, 5, 6, 9 exactly once with +, -, *, /, and parentheses to make 45. Return only the final JSON format requested by the system.",45,True,True,True,0.0,1.0,1.0,1.0,0.0,hard,single-agent incorrect but standard debate correct (discriminative uplift); focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0012,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 1, 2, 5, 10 exactly once with +, -, *, /, and parentheses to make 53. Return only the final JSON format requested by the system.",53,True,True,True,0.0,0.0,1.0,0.0,1.0,near-floor,single-agent and standard debate both incorrect on rep=1; focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0013,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 3, 5, 7, 8 exactly once with +, -, *, /, and parentheses to make 48. Return only the final JSON format requested by the system.",48,True,True,True,0.0,1.0,1.0,1.0,0.0,hard,single-agent incorrect but standard debate correct (discriminative uplift); focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0014,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 2, 4, 7, 9 exactly once with +, -, *, /, and parentheses to make 35. Return only the final JSON format requested by the system.",35,True,True,True,0.0,1.0,1.0,1.0,0.0,hard,single-agent incorrect but standard debate correct (discriminative uplift); focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0015,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 1, 6, 8, 9 exactly once with +, -, *, /, and parentheses to make 58. Return only the final JSON format requested by the system.",58,True,True,True,0.0,0.0,0.0,0.0,0.0,near-floor,single-agent and standard debate both incorrect on rep=1; focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0016,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 3, 3, 7, 8 exactly once with +, -, *, /, and parentheses to make 41. Return only the final JSON format requested by the system.",41,True,True,True,0.0,0.0,0.0,0.0,0.0,near-floor,single-agent and standard debate both incorrect on rep=1; focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0017,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 5, 5, 6, 7 exactly once with +, -, *, /, and parentheses to make 54. Return only the final JSON format requested by the system.",54,True,True,True,0.0,1.0,1.0,1.0,0.0,hard,single-agent incorrect but standard debate correct (discriminative uplift); focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0018,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 2, 3, 4, 8 exactly once with +, -, *, /, and parentheses to make 45. Return only the final JSON format requested by the system.",45,True,True,True,0.0,0.0,0.0,0.0,0.0,near-floor,single-agent and standard debate both incorrect on rep=1; focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0019,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 1, 4, 5, 9 exactly once with +, -, *, /, and parentheses to make 50. Return only the final JSON format requested by the system.",50,True,True,True,0.0,1.0,0.0,1.0,-1.0,hard,single-agent incorrect but standard debate correct (discriminative uplift); focal reruns add repetitions 2-3 in expanded Study 1 view
+countdown_0020,countdown,Countdown,verified Countdown generator (src/benchmarks/countdown_loader.py),"Use the numbers 3, 6, 7, 8 exactly once with +, -, *, /, and parentheses to make 35. Return only the final JSON format requested by the system.",35,True,True,True,0.0,1.0,1.0,1.0,0.0,hard,single-agent incorrect but standard debate correct (discriminative uplift); focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0001,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie.
+
+Alice says ""We are both Knights."" Bob says ""Alice is a Knave.""
+
+Determine the role of each person.","{""Alice"": ""Knave"", ""Bob"": ""Knight""}",True,True,True,1.0,1.0,1.0,0.0,0.0,easy,single-agent correct without deliberation; focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0002,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie.
+
+Alice says ""At least one of us is a Knave."" Bob says nothing.
+
+Determine the role of each person.","{""Alice"": ""Knight"", ""Bob"": ""Knave""}",True,True,True,1.0,1.0,1.0,0.0,0.0,easy,single-agent correct without deliberation; focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0003,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie.
+
+Alice says ""Bob is a Knight."" Bob says ""We are different types.""
+
+Determine the role of each person.","{""Alice"": ""Knave"", ""Bob"": ""Knave""}",True,True,True,0.0,0.0,0.0,0.0,0.0,near-floor,single-agent and standard debate both incorrect on rep=1; focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0004,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie.
+
+Alice says ""Bob is a Knave."" Bob says ""We are the same type.""
+
+Determine the role of each person.","{""Alice"": ""Knight"", ""Bob"": ""Knave""}",True,True,True,1.0,1.0,1.0,0.0,0.0,easy,single-agent correct without deliberation; focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0005,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie.
+
+Carl says ""We are the same type."" Dana says ""Carl is a Knight.""
+
+Determine the role of each person.","{""Carl"": ""Knight"", ""Dana"": ""Knight""}",True,True,True,0.0,1.0,0.0,1.0,-1.0,hard,single-agent incorrect but standard debate correct (discriminative uplift); focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0006,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie.
+
+Eve says ""We are both Knaves."" Frank says nothing.
+
+Determine the role of each person.","{""Eve"": ""Knave"", ""Frank"": ""Knight""}",True,True,True,1.0,1.0,1.0,0.0,0.0,easy,single-agent correct without deliberation; focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0007,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie.
+
+Grace says ""Exactly one of us is a Knight."" Henry says ""Grace is telling the truth.""
+
+Determine the role of each person.","{""Grace"": ""Knave"", ""Henry"": ""Knave""}",True,True,True,1.0,1.0,0.0,0.0,-1.0,easy,single-agent correct without deliberation; focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0008,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie.
+
+Iris says ""Jack is a Knave."" Jack says ""Neither of us is a Knave.""
+
+Determine the role of each person.","{""Iris"": ""Knight"", ""Jack"": ""Knave""}",True,True,True,1.0,1.0,1.0,0.0,0.0,easy,single-agent correct without deliberation; focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0009,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie.
+
+Kate says ""Leo and I are the same type."" Leo says ""Kate and I are different types.""
+
+Determine the role of each person.","{""Kate"": ""Knave"", ""Leo"": ""Knight""}",True,True,True,1.0,1.0,1.0,0.0,0.0,easy,single-agent correct without deliberation; focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0010,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie.
+
+Mike says ""If I am a Knight, then Nina is a Knave.""
+
+Determine the role of each person.","{""Mike"": ""Knight"", ""Nina"": ""Knave""}",True,True,True,1.0,1.0,1.0,0.0,0.0,easy,single-agent correct without deliberation; focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0011,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie.
+
+Oscar says ""Pam is a Knave."" Pam says ""We are not both Knaves.""
+
+Determine the role of each person.","{""Oscar"": ""Knave"", ""Pam"": ""Knight""}",True,True,True,0.0,1.0,1.0,1.0,0.0,hard,single-agent incorrect but standard debate correct (discriminative uplift); focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0012,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie.
+
+Quinn says ""Rose is a Knight, or I am a Knave.""
+
+Determine the role of each person.","{""Quinn"": ""Knight"", ""Rose"": ""Knight""}",True,True,True,1.0,1.0,0.0,0.0,-1.0,easy,single-agent correct without deliberation; focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0013,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie. Spies may either tell the truth or lie.
+
+There are exactly three people: Alice, Bob, and Charlie. One is a Knight, one is a Knave, and one is a Spy. Alice says ""I am the Knight."" Bob says ""Alice is telling the truth."" Charlie says ""I am the Spy.""
+
+Determine the role of each person.","{""Alice"": ""Knight"", ""Bob"": ""Spy"", ""Charlie"": ""Knave""}",True,True,True,0.0,0.0,0.0,0.0,0.0,near-floor,single-agent and standard debate both incorrect on rep=1; focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0014,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie. Spies may either tell the truth or lie.
+
+There are exactly three people: Alice, Bob, and Charlie. One is a Knight, one is a Knave, and one is a Spy. Alice says ""I am not the Spy."" Bob says ""Alice is the Knave."" Charlie says ""Bob is the Spy.""
+
+Determine the role of each person.","{""Alice"": ""Knight"", ""Bob"": ""Knave"", ""Charlie"": ""Spy""}",True,True,True,1.0,1.0,1.0,0.0,0.0,easy,single-agent correct without deliberation; focal reruns add repetitions 2-3 in expanded Study 1 view
+knight_knave_0015,knight_knave,Knight-Knave,deterministic Knight-Knave generator (src/benchmarks/knight_knave_loader.py),"Knights always tell the truth. Knaves always lie. Spies may either tell the truth or lie.
+
+There are exactly three people: Alice, Bob, and Charlie. One is a Knight, one is a Knave, and one is a Spy. Alice says ""I am the Spy."" Bob says ""That is true, Alice is the Spy."" Charlie says ""I am not the Spy.""
+
+Determine the role of each person.","{""Alice"": ""Knave"", ""Bob"": ""Spy"", ""Charlie"": ""Knight""}",True,True,True,0.0,0.0,1.0,0.0,1.0,near-floor,single-agent and standard debate both incorrect on rep=1; focal reruns add repetitions 2-3 in expanded Study 1 view

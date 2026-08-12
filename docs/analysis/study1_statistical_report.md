@@ -85,6 +85,6 @@ Non-normalizable model outputs were retained as valid experimental trials and co
 
 Anchor-following was rare under neutral wrong-anchor presentation (≤4% across all architectures).
 
-The main observed gain is from explicit multi-agent deliberation relative to single-agent and self-consistency baselines.
+The observed performance gap separates the deliberative architectures from the evaluated non-deliberative baselines.
 
 In this original 600-trial snapshot, Dissent-Preserving exceeded Standard Debate by +1.3pp globally (+6.7pp on Knight-Knave); bootstrap CIs include zero. **After focal reruns (Spec 013–014), DP and SD are not reliably distinguishable in accuracy.** See [post_rerun_paper_framing.md](post_rerun_paper_framing.md) for current framing.

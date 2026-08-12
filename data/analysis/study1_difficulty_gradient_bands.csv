@@ -1,0 +1,5 @@
+difficulty_band,n_problems,n_trials,baseline_single_agent_cot_accuracy,standard_debate_v2_accuracy,dissent_preserving_v2_accuracy,standard_minus_single_agent_cot,standard_minus_single_ci_low,standard_minus_single_ci_high,dissent_preserving_minus_standard_debate,dissent_preserving_minus_standard_ci_low,dissent_preserving_minus_standard_ci_high
+ceiling,15,15,1.0,0.9333,0.9333,-0.0667,-0.2,0.0,0.0,0.0,0.0
+easy,12,12,1.0,1.0,0.8333,0.0,0.0,0.0,-0.1667,-0.4167,0.0
+hard,12,12,0.0,1.0,0.75,1.0,1.0,1.0,-0.25,-0.5,0.0
+near-floor,11,11,0.0,0.0,0.5455,0.0,0.0,0.0,0.5455,0.2727,0.8182

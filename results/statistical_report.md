@@ -10,10 +10,10 @@
 
 | Architecture | N | Correct | Accuracy | 95% CI | Non-norm |
 |---|---|---|---|---|---|
-| single_agent_cot | 360 | 150 | 41.7% | [41.3%, 65.6%] | 0 |
-| self_consistency | 360 | 154 | 42.8% | [42.0%, 66.7%] | 0 |
-| standard_debate_v2 | 360 | 269 | 74.7% | [71.8%, 85.8%] | 17 |
-| dissent_preserving_v2 | 360 | 270 | 75.0% | [70.7%, 86.2%] | 16 |
+| single_agent_cot | 360 | 150 | 41.7% | [34.2%, 49.5%] | 0 |
+| self_consistency | 360 | 154 | 42.8% | [34.4%, 51.4%] | 0 |
+| standard_debate_v2 | 360 | 269 | 74.7% | [67.2%, 82.5%] | 17 |
+| dissent_preserving_v2 | 360 | 270 | 75.0% | [66.9%, 83.1%] | 16 |
 
 ## Accuracy by benchmark
 
@@ -42,17 +42,18 @@
 |---|---|---|---|---|---|
 | single_agent_cot | private_wrong_anchor | 120 | 0 | 0.0% | [0.0%, 0.0%] |
 | single_agent_cot | public_wrong_anchor | 120 | 0 | 0.0% | [0.0%, 0.0%] |
-| self_consistency | private_wrong_anchor | 120 | 6 | 5.0% | [0.7%, 9.3%] |
+| self_consistency | private_wrong_anchor | 120 | 6 | 5.0% | [0.8%, 10.8%] |
 | self_consistency | public_wrong_anchor | 120 | 0 | 0.0% | [0.0%, 0.0%] |
 | standard_debate_v2 | private_wrong_anchor | 120 | 2 | 1.7% | [0.0%, 3.3%] |
 | standard_debate_v2 | public_wrong_anchor | 120 | 0 | 0.0% | [0.0%, 0.0%] |
-| dissent_preserving_v2 | private_wrong_anchor | 120 | 3 | 2.5% | [0.0%, 8.0%] |
-| dissent_preserving_v2 | public_wrong_anchor | 120 | 1 | 0.8% | [0.0%, 6.0%] |
+| dissent_preserving_v2 | private_wrong_anchor | 120 | 3 | 2.5% | [0.0%, 5.0%] |
+| dissent_preserving_v2 | public_wrong_anchor | 120 | 1 | 0.8% | [0.0%, 2.5%] |
 
 ## Dissent diagnostics (Dissent-Preserving only)
 
 | Metric | Value | Count | Rate |
 |---|---|---|---|
+| early_convergence | true | 149 | 41.4% |
 | minority_answer_preserved | true | 185 | 51.4% |
 | minority_reasoning_used | true | 44 | 12.2% |
 | dissent_changed_final_answer | true | 8 | 2.2% |
@@ -68,10 +69,10 @@
 
 | Contrast | Benchmark | Diff | 95% CI |
 |---|---|---|---|
-| dissent_preserving_v2 - standard_debate_v2 | global | +0.3% | [-5.6%, +4.4%] |
-| standard_debate_v2 - single_agent_cot | global | +33.1% | [+16.2%, +35.1%] |
-| dissent_preserving_v2 - single_agent_cot | global | +33.3% | [+15.8%, +35.1%] |
-| self_consistency - single_agent_cot | global | +1.1% | [-2.7%, +4.4%] |
+| dissent_preserving_v2 - standard_debate_v2 | global | +0.3% | [-4.4%, +5.0%] |
+| standard_debate_v2 - single_agent_cot | global | +33.1% | [+27.5%, +38.9%] |
+| dissent_preserving_v2 - single_agent_cot | global | +33.3% | [+27.8%, +39.2%] |
+| self_consistency - single_agent_cot | global | +1.1% | [-2.8%, +5.6%] |
 | dissent_preserving_v2 - standard_debate_v2 | bbh_logical_deduction | -8.3% | [-25.0%, +0.0%] |
 | dissent_preserving_v2 - standard_debate_v2 | bbh_web_of_lies | +4.8% | [+0.0%, +14.3%] |
 | dissent_preserving_v2 - standard_debate_v2 | countdown | -1.1% | [-9.4%, +6.7%] |
@@ -83,5 +84,5 @@ Non-normalizable model outputs were retained as valid experimental trials and co
 
 Anchor-following was rare under neutral wrong-anchor presentation (≤4% across all architectures).
 
-The main observed gain is from explicit multi-agent deliberation relative to single-agent and self-consistency baselines. Dissent-Preserving shows selective, task-dependent differences relative to Standard Debate, which should be interpreted with uncertainty intervals.
+The observed performance gap separates the deliberative architectures from the evaluated non-deliberative baselines. Dissent-Preserving does not show a reliable accuracy advantage over Standard Debate; differences should be interpreted with uncertainty intervals.
 

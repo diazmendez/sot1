@@ -30,4 +30,4 @@
 
 ## Interpretation
 
-Explicit multi-agent deliberation improves hard reasoning relative to single-agent and self-consistency baselines. Dissent-Preserving does not show a reliable accuracy advantage over Standard Debate after focal reruns; its value is mechanistic and diagnostic.
+The deliberative architectures substantially outperform the evaluated non-deliberative baselines. Dissent-Preserving does not show a reliable accuracy advantage over Standard Debate after focal reruns; its value is process-level and diagnostic.
