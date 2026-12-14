@@ -2,7 +2,7 @@
 
 Code and data for:
 
-> Siyue Huang and Rogelio Diaz-Mendez. "Limits of Dissent Preservation and Neutral Anchoring in Multi-Agent LLM Reasoning." Manuscript, 2026.
+> Shehryar Khan, Siyue Huang and Rogelio Diaz-Mendez. "Limits of Dissent Preservation and Neutral Anchoring in Multi-Agent LLM Reasoning." Manuscript, 2026.
 
 ## Overview
 
@@ -15,7 +15,9 @@ We compare four reasoning architectures—single-agent chain-of-thought, self-co
 | Standard Debate | 74.7% |
 | Dissent-Preserving | 75.0% |
 
-Main findings: the deliberative architectures substantially outperform the evaluated non-deliberative baselines on the studied hard reasoning tasks; dissent-preserving structure does not provide a reliable additional accuracy advantage over standard debate; and neutral wrong anchors rarely capture group reasoning. The dissent-preserving protocol instead provides process-level observability into deliberation dynamics.
+Main findings: dissent-preserving structure does not provide a reliable accuracy advantage over standard debate, while costing about 1.75× its tokens. The dissent-preserving protocol instead provides process-level observability into deliberation dynamics. The deliberative architectures outperform the non-deliberative baselines, mostly on Countdown. The offline decomposition in Spec 018 shows that this gain arises after the first round rather than from voting, and that on Countdown a ground-truth-free verifier applied to self-consistency reasoning recovers a comparable accuracy.
+
+Two protocol issues limit what the wrong-anchor conditions can show; see "Known protocol issues" below. The anchor-following rates in `results/` should not be read as evidence about neutral wrong proposals.
 
 ## Repository structure
 
@@ -151,7 +153,7 @@ pytest src/tests/integration --run-integration
 ## Citation
 
 ```
-Siyue Huang and Rogelio Diaz-Mendez.
+Shehryar Khan, Siyue Huang and Rogelio Diaz-Mendez.
 "Limits of Dissent Preservation and Neutral Anchoring in Multi-Agent LLM Reasoning."
 Manuscript, 2026.
 ```
