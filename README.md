@@ -42,7 +42,8 @@ data/
 │   ├── study1_focal_reruns/                              Focal rerun logs (840 trials)
 │   ├── study2_claude_replication_reduced_main_contrast/  Claude Haiku 4.5 replication (final)
 │   ├── study1_focal_reruns_canary/                       Historical canary run (not used in paper)
-│   └── study2_claude_replication_canary/                 Historical canary run (not used in paper)
+│   ├── study2_claude_replication_canary/                 Historical canary run (not used in paper)
+│   └── study2_claude_replication_aborted_cost_calibration/  Aborted cost-calibration run (not used in paper)
 └── analysis/       Problem catalog and difficulty-gradient CSVs
 
 results/
