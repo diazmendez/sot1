@@ -2,7 +2,7 @@
 
 Code and data for:
 
-> Siyue Huang and Rogelio Diaz-Mendez. "Limits of Dissent Preservation and Neutral Anchoring in Multi-Agent LLM Reasoning." Manuscript, 2026.
+> Shehryar Khan, Siyue Huang and Rogelio Diaz-Mendez. "Limits of Dissent Preservation and Neutral Anchoring in Multi-Agent LLM Reasoning." Manuscript, 2026.
 
 ## Overview
 
@@ -15,7 +15,9 @@ We compare four reasoning architectures—single-agent chain-of-thought, self-co
 | Standard Debate | 74.7% |
 | Dissent-Preserving | 75.0% |
 
-Main findings: the deliberative architectures substantially outperform the evaluated non-deliberative baselines on the studied hard reasoning tasks; dissent-preserving structure does not provide a reliable additional accuracy advantage over standard debate; and neutral wrong anchors rarely capture group reasoning. The dissent-preserving protocol instead provides process-level observability into deliberation dynamics.
+Main findings: dissent-preserving structure does not provide a reliable accuracy advantage over standard debate, while costing about 1.75× its tokens. The dissent-preserving protocol instead provides process-level observability into deliberation dynamics. The deliberative architectures outperform the non-deliberative baselines, mostly on Countdown. The offline decomposition in Spec 018 shows that this gain arises after the first round rather than from voting, and that on Countdown a ground-truth-free verifier applied to self-consistency reasoning recovers a comparable accuracy.
+
+Two protocol issues limit what the wrong-anchor conditions can show; see "Known protocol issues" below. The anchor-following rates in `results/` should not be read as evidence about neutral wrong proposals.
 
 ## Repository structure
 
@@ -46,11 +48,12 @@ data/
 results/
 ├── tables/         Accuracy, contrast, anchor-following, and diagnostic tables
 ├── post_rerun/     Expanded dataset (1440 trials) statistics
+├── offline_decomposition/  Spec 018 reanalysis (voting vs. interaction, Countdown verifier, protocol audit)
 └── study2_claude/  Cross-provider replication results
 
 docs/
 ├── analysis/       Result summaries and reports
-├── specs/          Implementation specifications (000–017)
+├── specs/          Implementation specifications (000–018)
 ├── runs/           Run logs and audit reports
 └── runbooks/       Operational procedures
 ```
@@ -88,7 +91,19 @@ python3 -m src.analysis.study1_problem_catalog
 
 # Difficulty gradient
 python3 -m src.analysis.study1_difficulty_gradient
+
+# Offline decomposition and protocol audit (Spec 018; no model calls)
+python3 -m src.analysis.offline_decomposition
 ```
+
+## Known protocol issues (Spec 018)
+
+A pre-submission audit found two properties of the experimental protocol. Both are documented in `docs/specs/018_offline_decomposition_and_protocol_audit.md` and quantified from the committed logs in `results/offline_decomposition/`:
+
+1. **Answer before reasoning.** In every structured-output schema the answer field precedes `main_reason`, so first-pass outputs commit to an answer before reasoning. On Countdown, 30–45% of wrong first-pass gpt-4.1-mini answers (78–81% for Claude Haiku 4.5) contain a valid solution in their own reasoning.
+2. **Self-disclosing wrong anchors.** Wrong anchors are injected together with a generated rationale, and nearly all rationales state that the proposed answer is wrong (see `results/offline_decomposition/anchor_rationale_audit.csv`). The wrong-anchor conditions therefore do not test neutral wrong proposals.
+
+No trials were rerun; the logs are unchanged.
 
 ## Rerunning experiments from scratch
 
@@ -138,7 +153,7 @@ pytest src/tests/integration --run-integration
 ## Citation
 
 ```
-Siyue Huang and Rogelio Diaz-Mendez.
+Shehryar Khan, Siyue Huang and Rogelio Diaz-Mendez.
 "Limits of Dissent Preservation and Neutral Anchoring in Multi-Agent LLM Reasoning."
 Manuscript, 2026.
 ```

@@ -1,0 +1,6 @@
+check,n_trials,n_agree,agreement_rate
+single_agent_cot: recomputed vote correctness == logged final correctness,360,360.0,1.0
+self_consistency: recomputed vote correctness == logged final correctness,360,360.0,1.0
+"trial count, source=claude",210,,
+"trial count, source=focal",840,,
+"trial count, source=original",600,,
