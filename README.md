@@ -93,6 +93,9 @@ python3 -m src.analysis.study1_problem_catalog
 # Difficulty gradient
 python3 -m src.analysis.study1_difficulty_gradient
 
+# Global accuracy by anchor condition (paper Table 6)
+python3 -m src.analysis.anchor_accuracy_global
+
 # Offline decomposition and protocol audit (Spec 018; no model calls)
 python3 -m src.analysis.offline_decomposition
 ```
